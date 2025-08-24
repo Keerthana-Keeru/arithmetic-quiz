@@ -1,0 +1,191 @@
+{% extends "base.html" %}
+
+{% block content %}
+<div class="row">
+    <div class="col-md-12">
+        <h2>🎥 Arithmetic Progression Video Tutorials</h2>
+        <p class="lead">Comprehensive learning resources covering all AP concepts from basics to advanced problems.</p>
+    </div>
+</div>
+
+<div class="row">
+    <div class="col-md-6 mb-4">
+        <div class="card">
+            <div class="card-header bg-primary text-white">
+                <h5>📚 Basic Concepts</h5>
+            </div>
+            <div class="card-body">
+                <h6>1. Introduction to Arithmetic Progressions</h6>
+                <p class="text-muted">Understanding what AP is and identifying AP sequences</p>
+                <a href="https://www.youtube.com/results?search_query=arithmetic+progression+introduction+khan+academy" target="_blank" class="btn btn-sm btn-outline-primary">Find Videos</a>
+                <small class="d-block mt-2">Search Results | Khan Academy & Others</small>
+                
+                <hr>
+                
+                <h6>2. Finding Common Difference</h6>
+                <p class="text-muted">Learn to calculate and identify common difference in AP</p>
+                <a href="https://www.youtube.com/results?search_query=arithmetic+progression+common+difference+tutorial" target="_blank" class="btn btn-sm btn-outline-primary">Find Videos</a>
+                <small class="d-block mt-2">Search Results | Multiple Educators</small>
+            </div>
+        </div>
+    </div>
+
+    <div class="col-md-6 mb-4">
+        <div class="card">
+            <div class="card-header bg-success text-white">
+                <h5>🔢 Finding Terms</h5>
+            </div>
+            <div class="card-body">
+                <h6>3. nth Term Formula</h6>
+                <p class="text-muted">Master the formula: a_n = a + (n-1)d</p>
+                <a href="https://www.youtube.com/results?search_query=arithmetic+progression+nth+term+formula+examples" target="_blank" class="btn btn-sm btn-outline-success">Find Videos</a>
+                <small class="d-block mt-2">Search Results | Formula Explanations</small>
+                
+                <hr>
+                
+                <h6>4. Finding Missing Terms</h6>
+                <p class="text-muted">Techniques to find missing terms in AP sequences</p>
+                <a href="https://www.youtube.com/results?search_query=arithmetic+progression+missing+terms+problems" target="_blank" class="btn btn-sm btn-outline-success">Find Videos</a>
+                <small class="d-block mt-2">Search Results | Problem Solving</small>
+            </div>
+        </div>
+    </div>
+
+    <div class="col-md-6 mb-4">
+        <div class="card">
+            <div class="card-header bg-warning text-white">
+                <h5>➕ Sum of Terms</h5>
+            </div>
+            <div class="card-body">
+                <h6>5. Sum Formula</h6>
+                <p class="text-muted">Learn: S_n = n/2[2a + (n-1)d]</p>
+                <a href="https://www.youtube.com/results?search_query=arithmetic+progression+sum+formula+derivation" target="_blank" class="btn btn-sm btn-outline-warning">Find Videos</a>
+                <small class="d-block mt-2">Search Results | Formula Derivation</small>
+                
+                <hr>
+                
+                <h6>6. Sum Applications</h6>
+                <p class="text-muted">Real-world problems involving sum of AP terms</p>
+                <a href="https://www.youtube.com/results?search_query=arithmetic+progression+sum+word+problems" target="_blank" class="btn btn-sm btn-outline-warning">Find Videos</a>
+                <small class="d-block mt-2">Search Results | Application Problems</small>
+            </div>
+        </div>
+    </div>
+
+    <div class="col-md-6 mb-4">
+        <div class="card">
+            <div class="card-header bg-danger text-white">
+                <h5>🎯 Advanced Topics</h5>
+            </div>
+            <div class="card-body">
+                <h6>7. Word Problems</h6>
+                <p class="text-muted">Solving complex real-world AP problems</p>
+                <a href="https://www.youtube.com/results?search_query=arithmetic+progression+word+problems+class+10" target="_blank" class="btn btn-sm btn-outline-danger">Find Videos</a>
+                <small class="d-block mt-2">Search Results | Real-world Applications</small>
+                
+                <hr>
+                
+                <h6>8. AP in Competitive Exams</h6>
+                <p class="text-muted">Tricks and shortcuts for competitive exam problems</p>
+                <a href="https://www.youtube.com/results?search_query=arithmetic+progression+tricks+competitive+exams" target="_blank" class="btn btn-sm btn-outline-danger">Find Videos</a>
+                <small class="d-block mt-2">Search Results | Exam Preparation</small>
+            </div>
+        </div>
+    </div>
+</div>
+
+<div class="row">
+    <div class="col-md-12">
+        <div class="card bg-light">
+            <div class="card-body">
+                <h5>📝 Study Plan Recommendation</h5>
+                <div class="row">
+                    <div class="col-md-3">
+                        <h6>Week 1: Foundations</h6>
+                        <ul>
+                            <li>Watch basic concept videos</li>
+                            <li>Practice identification</li>
+                            <li>Take first quiz</li>
+                        </ul>
+                    </div>
+                    <div class="col-md-3">
+                        <h6>Week 2: Formulas</h6>
+                        <ul>
+                            <li>Master nth term formula</li>
+                            <li>Practice term finding</li>
+                            <li>Take intermediate quiz</li>
+                        </ul>
+                    </div>
+                    <div class="col-md-3">
+                        <h6>Week 3: Applications</h6>
+                        <ul>
+                            <li>Learn sum formulas</li>
+                            <li>Practice applications</li>
+                            <li>Solve word problems</li>
+                        </ul>
+                    </div>
+                    <div class="col-md-3">
+                        <h6>Week 4: Mastery</h6>
+                        <ul>
+                            <li>Advanced problems</li>
+                            <li>Take final quiz</li>
+                            <li>Review weak areas</li>
+                        </ul>
+                    </div>
+                </div>
+                
+                <div class="text-center mt-3">
+                    <a href="{{ url_for('quiz') }}" class="btn btn-success">Ready to Test Your Knowledge?</a>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+
+<div class="row mt-4">
+    <div class="col-md-12">
+        <div class="card">
+            <div class="card-header">
+                <h5>📖 Alternative Learning Resources</h5>
+            </div>
+            <div class="card-body">
+                <div class="row">
+                    <div class="col-md-4">
+                        <h6>🌐 Online Resources</h6>
+                        <ul>
+                            <li><a href="https://www.khanacademy.org/math/algebra/x2f8bb11595b61c86:sequences" target="_blank">Khan Academy - Sequences</a></li>
+                            <li><a href="https://byjus.com/maths/arithmetic-progression/" target="_blank">BYJU'S - AP Guide</a></li>
+                            <li><a href="https://www.mathsisfun.com/algebra/sequences-series.html" target="_blank">Math is Fun - Sequences</a></li>
+                        </ul>
+                    </div>
+                    <div class="col-md-4">
+                        <h6>📚 Study Materials</h6>
+                        <ul>
+                            <li>NCERT Class 10 Chapter 5</li>
+                            <li>RD Sharma Solutions</li>
+                            <li>RS Aggarwal Examples</li>
+                        </ul>
+                    </div>
+                    <div class="col-md-4">
+                        <h6>🎬 YouTube Channels</h6>
+                        <ul>
+                            <li><a href="https://www.youtube.com/c/khanacademy" target="_blank">Khan Academy</a></li>
+                            <li><a href="https://www.youtube.com/c/TheOrganicChemistryTutor" target="_blank">Organic Chemistry Tutor</a></li>
+                            <li><a href="https://www.youtube.com/c/professorleonard" target="_blank">Professor Leonard</a></li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+
+<div class="row mt-4">
+    <div class="col-md-12">
+        <div class="alert alert-info">
+            <h6>💡 Pro Tip:</h6>
+            <p class="mb-0">If any video links don't work, simply click "Find Videos" to search for current, available tutorials on that topic. YouTube's search will always show you the most recent and relevant content!</p>
+        </div>
+    </div>
+</div>
+{% endblock %}
